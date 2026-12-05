@@ -2,4 +2,11 @@
 Introductory robotics coding projects
 
 
-re-test
+will contain information on command-based structure and "lessons" setup
+
+
+
+
+hi
+notes:
+need robot container,robotpy, 
