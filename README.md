@@ -4,6 +4,7 @@ Introductory robotics coding projects
 
 will contain information on command-based structure and "lessons" setup
 
+RAHHGHHHHHH!!!-DY
 
 HI 👀-Étienne?
 
