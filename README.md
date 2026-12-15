@@ -8,6 +8,8 @@ RAHHGHHHHHH!!!-DY
 
 HI 👀-Étienne?
 
+I love Kriselle - leinad
+
 hi
 notes:
 need robot container,robotpy, 
